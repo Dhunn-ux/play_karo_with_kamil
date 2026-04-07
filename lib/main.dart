@@ -75,7 +75,7 @@ class _MainAppState extends State<MainApp> {
       'channel': 'Fit Life',
       'views': '2.3M',
       'likes': '89K',
-      'date': '3 days ago',
+      'date': '5 days ago',
       'thumbnail': '💪',
       'duration': '18:45',
     },
